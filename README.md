@@ -18,6 +18,16 @@ so anyone can easily just remove/comment in and out whichever they prefer.
 
 ## Important Notes
 
+### 0
+You might need to make macOS not block synthetic keyboard events. Long time since
+I've done that myself, but it should be here:
+
+```
+System Settings
+    Privacy & Security
+        Accessibility
+```
+
 ### 1
 I do not have the Vail adapter myself and tested this using a M-AUDIO midi keyboard...  
 
